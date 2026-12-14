@@ -8,8 +8,7 @@
 
 #
 
-<p align="center">Olá! eu sou a Yasmim e estou cursando o Técnico em informática para Internet 
-  da UTFPR de Campo Mourão.
+<p align="center">Graduated from the Internet Computing Technical Program at UTFPR – Campo Mourão.
 
 
 <img align="right" alt="" height="190px" src="./src/study.gif">

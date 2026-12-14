@@ -7,7 +7,6 @@
 
 <img align="center" width="100%" alt="Header" src="./src/header-gif.gif">
 
-##
 
 <p align="center">
   Graduated from the Internet Computing Technical Program at UTFPR – Campo Mourão.
